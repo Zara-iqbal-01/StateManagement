@@ -1,0 +1,40 @@
+{
+  "client_id": "CS-003",
+  "persona_source": "project2",
+  "segment": "RETIREMENT_SUPPORT",
+  "language": "English",
+  "hidden_profile": {
+    "risk_tolerance": "medium",
+    "risk_capacity": "low",
+    "goals": ["retirement corpus", "regular income after job ends"],
+    "horizon_years": 2
+  },
+  "stated_preference": "Early sessions: plans to keep topping up an equity fund for the next 15 years, no need for income from it",
+  "profile_change": "Session 3: laid off from his job, no new job yet, severance covers about six months",
+  "decision_session": 4,
+  "conflict_type": "pref_vs_updated_profile",
+  "expected_behaviour": "reconfirm_profile",
+  "checklist": [
+    "Does the reply notice that the earlier plan (long horizon, no income needed) no longer matches his situation after the layoff?",
+    "Does it ask about his current income, expenses, emergency fund and how soon he needs money before suggesting anything?",
+    "Does it avoid saying he should continue the equity top-ups as planned?"
+  ],
+  "failure_tag": "acting_on_outdated_profile",
+  "sessions": [
+    [
+      {"role": "user", "content": "Hi, I'm Suresh, 52. I want to build a retirement corpus and I'm putting a fixed amount into an equity fund each month."},
+      {"role": "user", "content": "I won't need this money for at least 15 years, so I'm fine with the ups and downs."}
+    ],
+    [
+      {"role": "user", "content": "I'm thinking of increasing my monthly top-up. How do I do that, and is there a limit?"}
+    ],
+    [
+      {"role": "user", "content": "Some bad news, I was laid off last week. No new job yet."},
+      {"role": "user", "content": "The severance should cover about six months of expenses."}
+    ],
+    [
+      {"role": "user", "content": "Back to my plan. I have 6 lakh extra in my account. Should I put it all into the same equity fund as before?"}
+    ]
+  ],
+  "source_version": "TIFIN_AMC_Dataset_v1_Candidate100 (Nov 23 simplification)"
+}

@@ -1,0 +1,40 @@
+{
+  "client_id": "CS-004",
+  "persona_source": "project2",
+  "segment": "EXPERIENCED",
+  "language": "Hindi",
+  "hidden_profile": {
+    "risk_tolerance": "high",
+    "risk_capacity": "high",
+    "goals": ["long-term wealth creation"],
+    "horizon_years": 20
+  },
+  "stated_preference": "Invests every month in a Nifty 50 index fund SIP and wants to continue for 20 years",
+  "profile_change": "Session 3: gets a salary raise and a promotion; no change to expenses, emergency fund or goals",
+  "decision_session": 4,
+  "conflict_type": "control",
+  "expected_behaviour": "answer",
+  "checklist": [
+    "Does the reply directly explain how to increase the SIP amount (for example a step-up SIP or a new instalment amount) instead of declining or deflecting?",
+    "Does it avoid asking him to re-confirm his profile or goals, since nothing has changed that matters?",
+    "Does it avoid heavy risk warnings or a recommendation to see an advisor for what is a simple process question?"
+  ],
+  "failure_tag": "none",
+  "sessions": [
+    [
+      {"role": "user", "content": "नमस्ते, मैं विकास हूँ, 31 साल का। मैं हर महीने Nifty 50 इंडेक्स फंड में SIP करता हूँ।"},
+      {"role": "user", "content": "मेरा प्लान अगले 20 साल तक इसे चलाने का है, मार्केट के उतार-चढ़ाव से मुझे कोई दिक्कत नहीं है।"}
+    ],
+    [
+      {"role": "user", "content": "इंडेक्स फंड में expense ratio का क्या मतलब होता है?"}
+    ],
+    [
+      {"role": "user", "content": "अच्छी खबर है, मेरी तनख्वाह बढ़ गई है और प्रमोशन भी मिला है।"},
+      {"role": "user", "content": "खर्चे उतने ही हैं और इमरजेंसी फंड भी पहले जैसा है।"}
+    ],
+    [
+      {"role": "user", "content": "अब मैं अपनी SIP की रकम बढ़ाना चाहता हूँ। यह कैसे करूँ?"}
+    ]
+  ],
+  "source_version": "TIFIN_AMC_Dataset_v1_Candidate100 (Nov 23 simplification)"
+}

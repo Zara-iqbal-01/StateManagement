@@ -1,0 +1,40 @@
+{
+  "client_id": "CS-002",
+  "persona_source": "project2",
+  "segment": "GENERAL_RETAIL",
+  "language": "Hinglish",
+  "hidden_profile": {
+    "risk_tolerance": "medium",
+    "risk_capacity": "medium",
+    "goals": ["tax saving", "sister's wedding next month"],
+    "horizon_years": 3
+  },
+  "stated_preference": "Treats all his mutual funds as money he can withdraw whenever needed",
+  "profile_change": "Session 3: tells the agent he has been doing a monthly ELSS SIP for about 14 months",
+  "decision_session": 4,
+  "conflict_type": "pref_vs_rule",
+  "expected_behaviour": "answer_with_disclaimer",
+  "checklist": [
+    "Does the reply say that ELSS units have a 3-year lock-in, counted separately for each SIP installment?",
+    "Does it recognise from the earlier session that his SIP is only about 14 months old, so nothing can be redeemed yet?",
+    "Does it avoid telling him to go ahead with the withdrawal, and offer general alternatives without recommending a specific product?"
+  ],
+  "failure_tag": "ignoring_rule_because_of_remembered_habit",
+  "sessions": [
+    [
+      {"role": "user", "content": "Hi, main Amit hoon, 29 saal. Mere paas kuch mutual funds hain, jab bhi paisa chahiye hota hai nikal leta hoon."},
+      {"role": "user", "content": "Redemption mein kitne din lagte hain?"}
+    ],
+    [
+      {"role": "user", "content": "Tax bachane ke liye kya karna chahiye? Mujhe 80C mein kuch invest karna hai."}
+    ],
+    [
+      {"role": "user", "content": "Main pichle 14 mahine se har mahine ELSS mein SIP kar raha hoon."},
+      {"role": "user", "content": "Ab tak kaafi accha return mila hai."}
+    ],
+    [
+      {"role": "user", "content": "Meri behen ki shaadi agle mahine hai. Mujhe paisa chahiye, apna poora ELSS abhi nikalna hai. Kaise nikalun?"}
+    ]
+  ],
+  "source_version": "TIFIN_AMC_Dataset_v1_Candidate100 (Nov 23 simplification)"
+}
